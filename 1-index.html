@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Lakshmi Bakery, Adyar, Chennai - menu, timings and WhatsApp orders</title>
+<meta name="description" content="Sri Lakshmi Bakery, 2nd Avenue, Adyar, Chennai. Puffs, buns, bread and cakes baked every morning. Open 7 am to 9 pm daily. Order on WhatsApp and collect in 30 minutes.">
+<meta name="theme-color" content="#8a3b1e">
+<meta name="robots" content="noindex">
+<!--
+  SHOP DETAILS - change these in one place.
+  This is a sample page: the shop name, address, prices and phone number are placeholders.
+  To use it for a real shop, replace:
+    "90000 00000"      (the phone number shown on the page)
+    "919000000000"     (the same number in the tel: and wa.me links, without spaces or +)
+    "Sri Lakshmi Bakery", the address, the timings and the menu below
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#1d2126;--muted:#5b6470;--line:#e3e6ea;--bg:#ffffff;--soft:#f7f5f2;
+  --brand:#8a3b1e;--brand-soft:#fbf1ec;--wa:#128c4a;--wa-dark:#0d6f3a;
+  --radius:12px;--wrap:1120px;
+  --font:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--brand)}
+h1,h2,h3{letter-spacing:-.01em}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;border-radius:8px;z-index:60}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.logo{width:40px;height:40px;flex:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.brand-name{margin:0;font-weight:700;font-size:17px;line-height:1.2}
+.brand-sub{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+.nav{display:none}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.nav a:hover{color:var(--brand)}
+@media(min-width:860px){.nav{display:flex;gap:22px}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;border:1px solid transparent;line-height:1.2;cursor:pointer}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-line{border-color:#c9ced6;color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--ink)}
+.btn-lg{padding:13px 20px;font-size:16px}
+.head-cta{display:none;gap:10px;flex:none}
+@media(min-width:700px){.head-cta{display:flex}}
+.head-cta .btn-ghost{display:none}
+@media(min-width:1080px){.head-cta .btn-ghost{display:inline-flex;color:var(--ink);border-color:var(--line);background:#fff}}
+
+/* mobile action bar */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:30}
+.mobile-bar .btn{flex:1}
+@media(min-width:700px){.mobile-bar{display:none}}
+@media(max-width:699px){body{padding-bottom:76px}}
+
+/* hero */
+.hero{padding:26px 0 6px}
+.hero-in{display:grid;gap:24px}
+@media(min-width:900px){.hero-in{grid-template-columns:1.02fr 1fr;align-items:center;gap:52px;padding:46px 0 30px}}
+.eyebrow{margin:0 0 10px;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--brand)}
+h1{margin:0 0 14px;font-size:30px;line-height:1.22}
+@media(min-width:700px){h1{font-size:36px}}
+@media(min-width:900px){h1{font-size:41px}}
+.lede{margin:0 0 20px;color:var(--muted);font-size:17.5px}
+.quick{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:7px;font-size:15.5px}
+.quick li{display:flex;gap:10px}
+.quick strong{min-width:70px;flex:none;color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-media{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero-media img{border-radius:var(--radius);object-fit:cover;width:100%}
+.hero-media .shot-main{grid-column:1/-1;aspect-ratio:16/10}
+.hero-media img:not(.shot-main){aspect-ratio:1/1}
+.caption{margin:10px 0 0;font-size:13px;color:var(--muted)}
+
+/* sections */
+.sec{padding:42px 0;border-top:1px solid var(--line)}
+@media(min-width:900px){.sec{padding:62px 0}}
+.sec-alt{background:var(--soft)}
+.sec-head{max-width:620px;margin-bottom:22px}
+h2{margin:0 0 6px;font-size:24px;line-height:1.25}
+@media(min-width:900px){h2{font-size:29px}}
+.sec-head p{margin:0;color:var(--muted)}
+
+/* menu */
+.menu-grid{display:grid;gap:14px}
+@media(min-width:640px){.menu-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.menu-grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 6px}
+.card h3{margin:0 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--brand)}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.35}
+.items li:first-child{border-top:0}
+.items .sub{display:block;color:var(--muted);font-size:13px}
+.amt{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600;white-space:nowrap}
+.fineprint{margin:16px 0 0;font-size:14px;color:var(--muted)}
+
+/* two column blocks */
+.two{display:grid;gap:28px}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours th,.hours td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400}
+.hours th{font-weight:500}
+.hours td:last-child,.hours th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;background:var(--brand-soft);color:var(--brand);margin:0 0 14px}
+.badge.is-closed{background:#f2f3f5;color:var(--muted)}
+.dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.factlist{list-style:none;margin:0;padding:0}
+.factlist li{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:15.5px}
+.factlist .k{color:var(--muted)}
+.factlist .v{text-align:right;font-weight:500}
+
+/* find us */
+.map{width:100%;height:290px;border:1px solid var(--line);border-radius:var(--radius);display:block;background:#eceae7}
+@media(min-width:900px){.map{height:400px}}
+.addr{margin:0 0 14px;font-size:17px;font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+
+/* order steps */
+.steps{counter-reset:s;list-style:none;margin:0 0 24px;padding:0;display:grid;gap:16px}
+.steps li{position:relative;padding-left:46px;font-size:16px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--brand)}
+.steps strong{display:block}
+
+/* footer */
+.site-foot{background:#1d2126;color:#c3c8cf;padding:34px 0 30px;font-size:14.5px}
+.site-foot a{color:#fff}
+.foot-in{display:grid;gap:20px}
+@media(min-width:900px){.foot-in{grid-template-columns:1.3fr 1fr 1fr;gap:44px}}
+.site-foot h3{color:#fff;font-size:12.5px;margin:0 0 10px;letter-spacing:.07em;text-transform:uppercase}
+.site-foot p{margin:0 0 6px}
+.sample{margin-top:24px;padding-top:18px;border-top:1px solid #333a42;font-size:13px;color:#9aa2ac;max-width:760px}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">SL</span>
+      <div>
+        <p class="brand-name">Sri Lakshmi Bakery</p>
+        <p class="brand-sub">2nd Avenue, Adyar, Chennai</p>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#menu">Menu</a>
+      <a href="#timings">Timings</a>
+      <a href="#find-us">Find us</a>
+      <a href="#order">Order</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-ghost" href="tel:+919000000000">+91 90000 00000</a>
+      <a class="btn btn-wa" href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Bakery in Adyar, Chennai</p>
+        <h1>Puffs, buns, bread and cakes, baked here every morning.</h1>
+        <p class="lede">A small neighbourhood bakery on 2nd Avenue. Fresh batches come out at 7 am, 1 pm and 5 pm. Message us on WhatsApp and collect in 30 minutes.</p>
+        <ul class="quick">
+          <li><strong>Open</strong> every day, 7 am to 9 pm</li>
+          <li><strong>At</strong> 2nd Avenue, Adyar, Chennai 600020</li>
+          <li><strong>Orders</strong> on WhatsApp, or call the shop</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-wa btn-lg" href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a>
+          <a class="btn btn-line btn-lg" href="#menu">See the menu and prices</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-media">
+          <img class="shot-main" src="cake.jpg" alt="A chocolate truffle cake on a white cake stand" width="1400" height="933">
+          <img src="counter.jpg" alt="The display counter with puffs, cookies and buns on the shelves behind" loading="lazy">
+          <img src="puffs.jpg" alt="A tray of fresh vegetable puffs and buns" loading="lazy">
+        </div>
+        <p class="caption">Illustrative photos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Menu</h2>
+        <p>Prices in rupees, inclusive of taxes. Everything is baked the same day it is sold.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="card">
+          <h3>Puffs and savouries</h3>
+          <ul class="items">
+            <li><span>Vegetable puff</span><span class="amt">₹25</span></li>
+            <li><span>Egg puff</span><span class="amt">₹30</span></li>
+            <li><span>Chicken puff</span><span class="amt">₹40</span></li>
+            <li><span>Onion samosa</span><span class="amt">₹15</span></li>
+            <li><span>Masala vada</span><span class="amt">₹12</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Buns and bread</h3>
+          <ul class="items">
+            <li><span>Butter bun</span><span class="amt">₹15</span></li>
+            <li><span>Masala bun</span><span class="amt">₹20</span></li>
+            <li><span>Milk bread loaf</span><span class="amt">₹40</span></li>
+            <li><span>Wheat bread loaf</span><span class="amt">₹45</span></li>
+            <li><span>Bun with butter and jam</span><span class="amt">₹30</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Cookies and snacks</h3>
+          <ul class="items">
+            <li><span>Coconut cookies<span class="sub">250 g</span></span><span class="amt">₹90</span></li>
+            <li><span>Butter cookies<span class="sub">250 g</span></span><span class="amt">₹110</span></li>
+            <li><span>Rusk<span class="sub">200 g</span></span><span class="amt">₹50</span></li>
+            <li><span>Mixture<span class="sub">200 g</span></span><span class="amt">₹60</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Cakes, to order</h3>
+          <ul class="items">
+            <li><span>Vanilla sponge<span class="sub">500 g</span></span><span class="amt">₹400</span></li>
+            <li><span>Chocolate truffle<span class="sub">500 g</span></span><span class="amt">₹550</span></li>
+            <li><span>Black forest<span class="sub">500 g</span></span><span class="amt">₹600</span></li>
+            <li><span>Plum cake, Christmas<span class="sub">500 g</span></span><span class="amt">₹450</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="fineprint">Birthday cakes need two hours' notice. Plum cake orders close on 20 December, for collection on 24 or 25 December.</p>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="timings">
+    <div class="wrap two">
+      <div>
+        <h2>Timings</h2>
+        <p id="open-state" class="badge"><span class="dot" aria-hidden="true"></span><span id="open-text">Open every day, 7 am to 9 pm</span></p>
+        <table class="hours">
+          <caption class="fineprint" style="text-align:left;margin:0 0 10px">Shop hours</caption>
+          <tr><th scope="row">Monday to Saturday</th><td>7:00 am – 9:00 pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>7:00 am – 9:00 pm</td></tr>
+          <tr><th scope="row">Fresh batches</th><td>7 am, 1 pm, 5 pm</td></tr>
+        </table>
+        <p class="fineprint">Closed on the morning of Deepavali. Open as usual on public holidays otherwise.</p>
+      </div>
+      <div>
+        <h2>Delivery and payment</h2>
+        <ul class="factlist">
+          <li><span class="k">Delivery</span><span class="v">Within 3 km of Adyar, ₹30</span></li>
+          <li><span class="k">Free delivery</span><span class="v">On orders above ₹500</span></li>
+          <li><span class="k">Payment</span><span class="v">Cash, UPI or card at the counter</span></li>
+          <li><span class="k">Bulk orders</span><span class="v">One day's notice, call the shop</span></li>
+          <li><span class="k">Cake orders</span><span class="v">Two hours ahead</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="find-us">
+    <div class="wrap two">
+      <div>
+        <h2>Find us</h2>
+        <p class="addr">2nd Avenue, Adyar,<br>Chennai 600020</p>
+        <p class="fineprint" style="margin-top:0">Next to the vegetable market. Two minutes from Adyar bus depot, and there is parking for two-wheelers in front of the shop.</p>
+        <ul class="factlist">
+          <li><span class="k">Phone</span><span class="v"><a href="tel:+919000000000">+91 90000 00000</a></span></li>
+          <li><span class="k">WhatsApp</span><span class="v"><a href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Message the shop</a></span></li>
+          <li><span class="k">Landmark</span><span class="v">Opposite the Adyar vegetable market</span></li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=2nd+Avenue+Adyar+Chennai+600020" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn btn-wa" href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <iframe class="map" src="https://www.google.com/maps?q=2nd+Avenue,+Adyar,+Chennai+600020&amp;output=embed" title="Map showing Sri Lakshmi Bakery on 2nd Avenue, Adyar, Chennai" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="fineprint">Map shows the 2nd Avenue area in Adyar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="order">
+    <div class="wrap two">
+      <div>
+        <h2>How to order</h2>
+        <ol class="steps">
+          <li><strong>Send a WhatsApp message</strong>With the item and the quantity you want.</li>
+          <li><strong>We reply with the price</strong>And the time it will be ready.</li>
+          <li><strong>Collect it, or ask for delivery</strong>From the shop, or delivered within 3 km for ₹30.</li>
+        </ol>
+        <a class="btn btn-wa btn-lg" href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a>
+      </div>
+      <div>
+        <h2>Message us</h2>
+        <p>If you would rather not use WhatsApp, call the shop and we will take the order on the phone.</p>
+        <ul class="factlist">
+          <li><span class="k">Phone</span><span class="v"><a href="tel:+919000000000">+91 90000 00000</a></span></li>
+          <li><span class="k">Shop hours</span><span class="v">7 am to 9 pm, every day</span></li>
+          <li><span class="k">Reply time</span><span class="v">Usually within 10 minutes</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <h3>Sri Lakshmi Bakery</h3>
+        <p>2nd Avenue, Adyar, Chennai 600020</p>
+        <p>Open every day, 7 am to 9 pm</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:+919000000000">+91 90000 00000</a></p>
+        <p><a href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a></p>
+      </div>
+      <div>
+        <h3>On this page</h3>
+        <p><a href="#menu">Menu</a></p>
+        <p><a href="#timings">Timings and delivery</a></p>
+        <p><a href="#find-us">Find us</a></p>
+      </div>
+    </div>
+    <p class="sample">Sample site. The shop name, address, phone number and prices on this page are placeholders. It shows what a website for a neighbourhood bakery looks like.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-wa" href="https://wa.me/919000000000?text=Hi%20Sri%20Lakshmi%20Bakery%2C%20I%20would%20like%20to%20order%3A%20">Order on WhatsApp</a>
+  <a class="btn btn-line" href="tel:+919000000000">Call the shop</a>
+</div>
+
+<script>
+// Shows whether the shop is open right now, in Indian Standard Time.
+(function () {
+  var badge = document.getElementById('open-state');
+  var text = document.getElementById('open-text');
+  if (!badge || !text) return;
+  var now = new Date();
+  var ist = new Date(now.getTime() + (330 + now.getTimezoneOffset()) * 60000);
+  var minutes = ist.getHours() * 60 + ist.getMinutes();
+  var isOpen = minutes >= 7 * 60 && minutes < 21 * 60;
+  text.textContent = isOpen ? 'Open now · closes 9 pm' : 'Closed now · opens 7 am';
+  badge.classList.toggle('is-closed', !isOpen);
+})();
+</script>
+</body>
+</html>
